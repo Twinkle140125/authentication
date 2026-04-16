@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Signup</h2>
+
+  <input type="text" id="name" placeholder="Full Name">
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+  <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+  <button onclick="signup()">Signup</button>
+
+  <p id="signupError" class="error"></p>
+
+  <p>Already have an account? <a href="index.html">Login</a></p>
+</div>
+
+<script src="auth.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
